@@ -17,4 +17,4 @@ Salary, prices and the job market in Bahrain, from official open data. Arabic an
 
 Live: https://maashak.abdulrahmanbh.com
 
-Plain HTML, CSS and JavaScript with no dependencies. Data is checked daily.
+Plain HTML, CSS and JavaScript with no dependencies. Set to check the source daily; if the source looks wrong, the old figures stay.
